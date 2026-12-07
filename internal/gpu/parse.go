@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // App is one row from nvidia-smi compute-apps.

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 	"github.com/shirou/gopsutil/v4/cpu"
 	"github.com/shirou/gopsutil/v4/disk"
 	"github.com/shirou/gopsutil/v4/host"

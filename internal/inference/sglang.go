@@ -3,7 +3,7 @@ package inference
 import (
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // applySGLang fills engine stats from a SGLang /metrics scrape.

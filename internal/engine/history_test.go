@@ -3,7 +3,7 @@ package engine
 import (
 	"testing"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 func TestHistoryCapsAndRepeats(t *testing.T) {

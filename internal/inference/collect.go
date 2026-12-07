@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // Collector polls SGLang and vLLM Prometheus endpoints.
@@ -127,7 +127,7 @@ func (c *Collector) get(ctx context.Context, url string) (string, int, error) {
 	if err != nil {
 		return "", 0, err
 	}
-	req.Header.Set("User-Agent", "aitop")
+	req.Header.Set("User-Agent", "enginetop")
 	resp, err := c.client.Do(req)
 	if err != nil {
 		return "", 0, err
@@ -198,7 +198,7 @@ func fetchModel(ctx context.Context, client *http.Client, root string) string {
 	if err != nil {
 		return ""
 	}
-	req.Header.Set("User-Agent", "aitop")
+	req.Header.Set("User-Agent", "enginetop")
 	resp, err := client.Do(req)
 	if err != nil {
 		return ""

@@ -7,12 +7,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/config"
-	"github.com/UdayabaskarG/aitop/internal/gpu"
-	"github.com/UdayabaskarG/aitop/internal/inference"
-	"github.com/UdayabaskarG/aitop/internal/metrics"
-	"github.com/UdayabaskarG/aitop/internal/process"
-	"github.com/UdayabaskarG/aitop/internal/system"
+	"github.com/UdayabaskarG/enginetop/internal/config"
+	"github.com/UdayabaskarG/enginetop/internal/gpu"
+	"github.com/UdayabaskarG/enginetop/internal/inference"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/process"
+	"github.com/UdayabaskarG/enginetop/internal/system"
 )
 
 // Engine is the monitoring core behind the dashboard and the one-shot commands

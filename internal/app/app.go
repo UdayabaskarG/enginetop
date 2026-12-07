@@ -5,12 +5,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/config"
-	"github.com/UdayabaskarG/aitop/internal/gpu"
-	"github.com/UdayabaskarG/aitop/internal/inference"
-	"github.com/UdayabaskarG/aitop/internal/system"
-	"github.com/UdayabaskarG/aitop/internal/tui"
-	"github.com/UdayabaskarG/aitop/internal/version"
+	"github.com/UdayabaskarG/enginetop/internal/config"
+	"github.com/UdayabaskarG/enginetop/internal/gpu"
+	"github.com/UdayabaskarG/enginetop/internal/inference"
+	"github.com/UdayabaskarG/enginetop/internal/system"
+	"github.com/UdayabaskarG/enginetop/internal/tui"
+	"github.com/UdayabaskarG/enginetop/internal/version"
 )
 
 type options struct {
@@ -30,7 +30,7 @@ func Run(args []string) error {
 	}
 	if len(rest) == 0 {
 		if opts.version {
-			fmt.Println("aitop", version.Version)
+			fmt.Println("enginetop", version.Version)
 			return nil
 		}
 		return tui.Run(opts.Config)
@@ -44,7 +44,7 @@ func Run(args []string) error {
 		if len(rest) != 1 {
 			return fmt.Errorf("unknown command %q", strings.Join(rest, " "))
 		}
-		fmt.Println("aitop", version.Version)
+		fmt.Println("enginetop", version.Version)
 		return nil
 	case "gpu":
 		if len(rest) == 1 {
@@ -53,7 +53,7 @@ func Run(args []string) error {
 		if len(rest) == 2 && rest[1] == "processes" {
 			return gpu.PrintProcesses()
 		}
-		return fmt.Errorf("unknown command %q (try: aitop gpu)", strings.Join(rest, " "))
+		return fmt.Errorf("unknown command %q (try: enginetop gpu)", strings.Join(rest, " "))
 	case "system":
 		if len(rest) != 1 {
 			return fmt.Errorf("unknown command %q", strings.Join(rest, " "))
@@ -65,7 +65,7 @@ func Run(args []string) error {
 		}
 		return inference.PrintSummary(opts.SGLangURL, opts.VLLMURL)
 	default:
-		return fmt.Errorf("unknown command %q (try: aitop help)", rest[0])
+		return fmt.Errorf("unknown command %q (try: enginetop help)", rest[0])
 	}
 }
 
@@ -110,16 +110,16 @@ func parseArgs(args []string) (options, []string, error) {
 }
 
 func printHelp() {
-	fmt.Printf(`AITop %s — Monitor Everything. Optimize Intelligence.
+	fmt.Printf(`EngineTop %s — Monitor Everything. Optimize Intelligence.
 
 Usage:
-  aitop                         Interactive dashboard
-  aitop gpu                     NVIDIA GPU summary
-  aitop gpu processes           GPU compute processes
-  aitop system                  CPU, memory, disk, and network
-  aitop inference               SGLang and vLLM metrics
-  aitop version                 Show version
-  aitop help                    Show this help
+  enginetop                         Interactive dashboard
+  enginetop gpu                     NVIDIA GPU summary
+  enginetop gpu processes           GPU compute processes
+  enginetop system                  CPU, memory, disk, and network
+  enginetop inference               SGLang and vLLM metrics
+  enginetop version                 Show version
+  enginetop help                    Show this help
 
 Options:
   --sglang URL                  SGLang server (default http://127.0.0.1:30000)
@@ -127,8 +127,8 @@ Options:
   --interval 1s                 Dashboard refresh interval (minimum 250ms)
 
 Environment:
-  AITOP_SGLANG_URL              Same as --sglang
-  AITOP_VLLM_URL                Same as --vllm
+  ENGINETOP_SGLANG_URL              Same as --sglang
+  ENGINETOP_VLLM_URL                Same as --vllm
 
 Dashboard keys:
   q quit    ? help    tab cycle panels    1-9 select GPU    0 or a all GPUs

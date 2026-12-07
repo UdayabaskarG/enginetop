@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // PrintSummary scrapes the configured servers and writes a text report.

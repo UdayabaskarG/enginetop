@@ -1,4 +1,4 @@
-module github.com/UdayabaskarG/aitop
+module github.com/UdayabaskarG/enginetop
 
 go 1.26.0
 

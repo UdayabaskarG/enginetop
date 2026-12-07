@@ -4,10 +4,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/config"
-	"github.com/UdayabaskarG/aitop/internal/engine"
-	"github.com/UdayabaskarG/aitop/internal/metrics"
-	"github.com/UdayabaskarG/aitop/internal/process"
+	"github.com/UdayabaskarG/enginetop/internal/config"
+	"github.com/UdayabaskarG/enginetop/internal/engine"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/process"
 	tea "github.com/charmbracelet/bubbletea"
 )
 

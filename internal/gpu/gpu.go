@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // ErrUnavailable means nvidia-smi is not installed. Callers treat that as an

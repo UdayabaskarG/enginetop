@@ -15,11 +15,11 @@ type Config struct {
 }
 
 // Default reads optional environment overrides.
-// AITOP_SGLANG_URL and AITOP_VLLM_URL replace the localhost ports.
+// ENGINETOP_SGLANG_URL and ENGINETOP_VLLM_URL replace the localhost ports.
 func Default() Config {
 	return Config{
-		SGLangURL: NormalizeURL(os.Getenv("AITOP_SGLANG_URL"), "http://127.0.0.1:30000"),
-		VLLMURL:   NormalizeURL(os.Getenv("AITOP_VLLM_URL"), "http://127.0.0.1:8000"),
+		SGLangURL: NormalizeURL(os.Getenv("ENGINETOP_SGLANG_URL"), "http://127.0.0.1:30000"),
+		VLLMURL:   NormalizeURL(os.Getenv("ENGINETOP_VLLM_URL"), "http://127.0.0.1:8000"),
 		Interval:  time.Second,
 	}
 }

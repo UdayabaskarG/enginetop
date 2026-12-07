@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/config"
-	"github.com/UdayabaskarG/aitop/internal/engine"
-	"github.com/UdayabaskarG/aitop/internal/metrics"
-	"github.com/UdayabaskarG/aitop/internal/process"
+	"github.com/UdayabaskarG/enginetop/internal/config"
+	"github.com/UdayabaskarG/enginetop/internal/engine"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/process"
 	tea "github.com/charmbracelet/bubbletea"
 )
 
@@ -30,7 +30,7 @@ func TestDashboardShowsGPUProcessesAndInference(t *testing.T) {
 	m := fixtureModel(120, 40)
 	plain := stripANSI(m.View())
 	for _, want := range []string{
-		"AITop", "0.3.0", "H100", "highcpu-worker", "SGLang", "vLLM",
+		"EngineTop", "0.3.0", "H100", "highcpu-worker", "SGLang", "vLLM",
 		"TTFT", "TPOT", "KV", "qwen/qwen2.5-0.5b", "280/700W",
 	} {
 		if !strings.Contains(plain, want) {

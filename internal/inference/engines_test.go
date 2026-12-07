@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 func TestSGLangPrefersThroughputGauge(t *testing.T) {

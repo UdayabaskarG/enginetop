@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/UdayabaskarG/aitop/internal/config"
+	"github.com/UdayabaskarG/enginetop/internal/config"
 )
 
 func TestCollectSmoke(t *testing.T) {

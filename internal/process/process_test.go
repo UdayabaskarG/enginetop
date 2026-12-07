@@ -3,7 +3,7 @@ package process
 import (
 	"testing"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 func sample() []metrics.Process {

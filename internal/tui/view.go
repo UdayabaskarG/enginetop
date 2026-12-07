@@ -6,9 +6,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
-	"github.com/UdayabaskarG/aitop/internal/process"
-	"github.com/UdayabaskarG/aitop/internal/version"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/process"
+	"github.com/UdayabaskarG/enginetop/internal/version"
 	"github.com/charmbracelet/lipgloss"
 )
 
@@ -92,7 +92,7 @@ func (m Model) View() string {
 }
 
 func (m Model) viewTooSmall() string {
-	msg := fmt.Sprintf("Terminal %dx%d is too small. AITop needs %dx%d.", m.width, m.height, minWidth, minHeight)
+	msg := fmt.Sprintf("Terminal %dx%d is too small. EngineTop needs %dx%d.", m.width, m.height, minWidth, minHeight)
 	lines := make([]string, m.height)
 	for i := range lines {
 		lines[i] = clip("", m.width)
@@ -143,7 +143,7 @@ func (m Model) viewDashboard() string {
 }
 
 func (m Model) headerLine() string {
-	left := boldfg(colTeal, "AITop") + fg(colMuted, " "+version.Version)
+	left := boldfg(colTeal, "EngineTop") + fg(colMuted, " "+version.Version)
 	if m.ready {
 		h := m.snapshot.Host
 		left += fg(colText, fmt.Sprintf("  %s  %s/%s", emptyDash(h.Hostname), emptyDash(h.OS), emptyDash(h.Arch)))
@@ -253,7 +253,7 @@ func (m Model) gpuBox(w, h int) string {
 		msg := "No NVIDIA GPUs found."
 		switch {
 		case strings.Contains(m.snapshot.GPUError, "not installed"):
-			msg = "No NVIDIA GPU detected. nvidia-smi is not installed, so this panel stays empty until AITop runs on a machine with an NVIDIA driver."
+			msg = "No NVIDIA GPU detected. nvidia-smi is not installed, so this panel stays empty until EngineTop runs on a machine with an NVIDIA driver."
 		case m.snapshot.GPUError != "":
 			msg = m.snapshot.GPUError
 		}

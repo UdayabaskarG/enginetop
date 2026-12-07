@@ -1,6 +1,6 @@
 package engine
 
-import "github.com/UdayabaskarG/aitop/internal/metrics"
+import "github.com/UdayabaskarG/enginetop/internal/metrics"
 
 // History keeps the recent samples the dashboard draws as graphs.
 // It is fed by the TUI and is not involved in collection.

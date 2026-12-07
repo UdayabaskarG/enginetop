@@ -3,7 +3,7 @@ package inference
 import (
 	"time"
 
-	"github.com/UdayabaskarG/aitop/internal/metrics"
+	"github.com/UdayabaskarG/enginetop/internal/metrics"
 )
 
 // applyVLLM fills engine stats from a vLLM /metrics scrape.
