@@ -9,8 +9,6 @@
 
 **EngineTop** is an open-source, local-first terminal command center for AI infrastructure. It brings GPU, system, process, and LLM inference visibility into one fast CLI/TUI.
 
-The project previously lived in the [aitop](https://github.com/UdayabaskarG/aitop) repository. Development continues here, in [enginetop](https://github.com/UdayabaskarG/enginetop).
-
 Built for developers, AI engineers, and infrastructure teams running GPU workloads, LLM inference servers, and self-hosted AI platforms.
 
 ## Features
