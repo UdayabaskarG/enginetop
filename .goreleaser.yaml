@@ -20,5 +20,18 @@ archives:
   - formats:
       - tar.gz
 
+nfpms:
+  - package_name: enginetop
+    file_name_template: "{{ .ProjectName }}_{{ .Os }}_{{ .Arch }}"
+    maintainer: UdayabaskarG
+    homepage: https://github.com/UdayabaskarG/enginetop
+    description: Local-first terminal command center for AI infrastructure.
+    license: Apache-2.0
+    formats:
+      - deb
+    bindir: /usr/bin
+    section: utils
+    priority: optional
+
 checksum:
   name_template: checksums.txt

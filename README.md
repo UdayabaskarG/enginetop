@@ -26,11 +26,27 @@ Metric availability depends on hardware, drivers, permissions, and collector sup
 
 ### Homebrew (macOS)
 
-Install EngineTop using the custom Homebrew tap:
+Install the release binary with Homebrew. This does not install Go:
 
 ```bash
 brew install UdayabaskarG/enginetop/enginetop
 ```
+
+### Ubuntu
+
+Install the release package with apt. This does not install Go. EngineTop is not in the Ubuntu archives, so apt installs the `.deb` from the latest GitHub release:
+
+```bash
+sudo apt update
+sudo apt install -y curl ca-certificates
+
+arch=$(dpkg --print-architecture)
+curl -fsSL -o /tmp/enginetop.deb \
+  "https://github.com/UdayabaskarG/enginetop/releases/latest/download/enginetop_linux_${arch}.deb"
+sudo apt install -y /tmp/enginetop.deb
+```
+
+GPU metrics also need `nvidia-smi` from the NVIDIA driver. Host metrics work without it.
 
 ### Download a Binary
 
