@@ -1,10 +1,10 @@
 version: 2
 
-project_name: aitop
+project_name: enginetop
 
 builds:
-  - main: ./cmd/aitop
-    binary: aitop
+  - main: ./cmd/enginetop
+    binary: enginetop
     env:
       - CGO_ENABLED=0
     goos:

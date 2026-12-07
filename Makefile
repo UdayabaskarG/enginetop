@@ -1,10 +1,10 @@
 .PHONY: build run test fmt
 
 build:
-	go build -o bin/aitop ./cmd/aitop
+	go build -o bin/enginetop ./cmd/enginetop
 
 run:
-	go run ./cmd/aitop
+	go run ./cmd/enginetop
 
 test:
 	go test ./...

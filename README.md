@@ -1,13 +1,15 @@
-# AITop
+# EngineTop
 
 **Monitor Everything. Optimize Intelligence.**
 
-[![Release](https://img.shields.io/github/v/release/UdayabaskarG/aitop)](https://github.com/UdayabaskarG/aitop/releases)
-[![License](https://img.shields.io/github/license/UdayabaskarG/aitop)](LICENSE)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/UdayabaskarG/aitop)](go.mod)
-[![GitHub Stars](https://img.shields.io/github/stars/UdayabaskarG/aitop)](https://github.com/UdayabaskarG/aitop/stargazers)
+[![Release](https://img.shields.io/github/v/release/UdayabaskarG/enginetop)](https://github.com/UdayabaskarG/enginetop/releases)
+[![License](https://img.shields.io/github/license/UdayabaskarG/enginetop)](LICENSE)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/UdayabaskarG/enginetop)](go.mod)
+[![GitHub Stars](https://img.shields.io/github/stars/UdayabaskarG/enginetop)](https://github.com/UdayabaskarG/enginetop/stargazers)
 
-**AITop** is an open-source, local-first terminal command center for AI infrastructure. It brings GPU, system, process, and LLM inference visibility into one fast CLI/TUI.
+**EngineTop** is an open-source, local-first terminal command center for AI infrastructure. It brings GPU, system, process, and LLM inference visibility into one fast CLI/TUI.
+
+The project previously lived in the [aitop](https://github.com/UdayabaskarG/aitop) repository. Development continues here, in [enginetop](https://github.com/UdayabaskarG/enginetop).
 
 Built for developers, AI engineers, and infrastructure teams running GPU workloads, LLM inference servers, and self-hosted AI platforms.
 
@@ -26,17 +28,17 @@ Metric availability depends on hardware, drivers, permissions, and collector sup
 
 ### Homebrew (macOS)
 
-Install AITop using the custom Homebrew tap:
+Install EngineTop using the custom Homebrew tap:
 
 ```bash
-brew install UdayabaskarG/aitop/aitop
+brew install UdayabaskarG/enginetop/enginetop
 ```
 
 ### Download a Binary
 
 Download the latest release for your operating system and architecture:
 
-**[Download AITop Releases](https://github.com/UdayabaskarG/aitop/releases)**
+**[Download EngineTop Releases](https://github.com/UdayabaskarG/enginetop/releases)**
 
 Available release targets:
 
@@ -50,12 +52,12 @@ Available release targets:
 Requirements: Go 1.26 or later.
 
 ```bash
-git clone https://github.com/UdayabaskarG/aitop.git
-cd aitop
+git clone https://github.com/UdayabaskarG/enginetop.git
+cd enginetop
 
-go build -o aitop ./cmd/aitop
+go build -o enginetop ./cmd/enginetop
 
-./aitop
+./enginetop
 ```
 
 ## Quick Start
@@ -63,43 +65,43 @@ go build -o aitop ./cmd/aitop
 Launch the interactive dashboard:
 
 ```bash
-aitop
+enginetop
 ```
 
 Display GPU information:
 
 ```bash
-aitop gpu
+enginetop gpu
 ```
 
 Display GPU-consuming processes:
 
 ```bash
-aitop gpu processes
+enginetop gpu processes
 ```
 
 Display system information:
 
 ```bash
-aitop system
+enginetop system
 ```
 
 Display LLM inference metrics:
 
 ```bash
-aitop inference
+enginetop inference
 ```
 
 Display the installed version:
 
 ```bash
-aitop version
+enginetop version
 ```
 
 Show available commands and options:
 
 ```bash
-aitop help
+enginetop help
 ```
 
 ## Dashboard Controls
@@ -123,7 +125,7 @@ The terminal UI displays snapshots provided by the monitoring engine. Metric col
 
 ## LLM Inference Monitoring
 
-AITop provides monitoring integrations for self-hosted LLM inference engines.
+EngineTop provides monitoring integrations for self-hosted LLM inference engines.
 
 ### Supported Engines
 
@@ -138,33 +140,33 @@ AITop provides monitoring integrations for self-hosted LLM inference engines.
 Connect to an SGLang server:
 
 ```bash
-aitop --sglang http://127.0.0.1:30000
+enginetop --sglang http://127.0.0.1:30000
 ```
 
 Connect to a vLLM server:
 
 ```bash
-aitop --vllm http://127.0.0.1:8000
+enginetop --vllm http://127.0.0.1:8000
 ```
 
 Monitor both endpoints:
 
 ```bash
-aitop --sglang http://127.0.0.1:30000 \
-      --vllm http://127.0.0.1:8000
+enginetop --sglang http://127.0.0.1:30000 \
+          --vllm http://127.0.0.1:8000
 ```
 
 You can also configure the endpoints using environment variables:
 
 ```bash
-export AITOP_SGLANG_URL=http://127.0.0.1:30000
-export AITOP_VLLM_URL=http://127.0.0.1:8000
+export ENGINETOP_SGLANG_URL=http://127.0.0.1:30000
+export ENGINETOP_VLLM_URL=http://127.0.0.1:8000
 ```
 
 Set the dashboard refresh interval:
 
 ```bash
-aitop --interval 500ms
+enginetop --interval 500ms
 ```
 
 **SGLang:** Start the inference server with `--enable-metrics` to expose its metrics endpoint.
@@ -177,28 +179,28 @@ Available inference metrics depend on the engine, server configuration, and expo
 
 | Command | Description |
 |---|---|
-| `aitop` | Launch interactive terminal dashboard |
-| `aitop gpu` | Display GPU summary |
-| `aitop gpu processes` | Display GPU-consuming processes |
-| `aitop system` | Display CPU, RAM, disk, and network information |
-| `aitop inference` | Display SGLang and vLLM inference metrics |
-| `aitop version` | Display installed version |
-| `aitop help` | Display command help |
+| `enginetop` | Launch interactive terminal dashboard |
+| `enginetop gpu` | Display GPU summary |
+| `enginetop gpu processes` | Display GPU-consuming processes |
+| `enginetop system` | Display CPU, RAM, disk, and network information |
+| `enginetop inference` | Display SGLang and vLLM inference metrics |
+| `enginetop version` | Display installed version |
+| `enginetop help` | Display command help |
 
 ### Planned Commands
 
 | Command | Description |
 |---|---|
-| `aitop diagnose` | Run infrastructure health checks |
-| `aitop record` | Record and replay diagnostic sessions |
-| `aitop export` | Export metrics and reports |
+| `enginetop diagnose` | Run infrastructure health checks |
+| `enginetop record` | Record and replay diagnostic sessions |
+| `enginetop export` | Export metrics and reports |
 
 ## Architecture
 
-AITop separates metric collection from presentation. Collectors gather information, the monitoring engine assembles snapshots, and the terminal interface renders the results.
+EngineTop separates metric collection from presentation. Collectors gather information, the monitoring engine assembles snapshots, and the terminal interface renders the results.
 
 ```text
-                  AITop CLI / TUI
+                EngineTop CLI / TUI
                          |
                Metrics & Event Model
                          |
@@ -216,13 +218,13 @@ AITop separates metric collection from presentation. Collectors gather informati
                     InferenceOps
 ```
 
-## AITop and InferenceOps
+## EngineTop and InferenceOps
 
-AITop complements [InferenceOps](https://github.com/UdayabaskarG/InferenceOps), a separate project focused on centralized LLM infrastructure management.
+EngineTop complements [InferenceOps](https://github.com/UdayabaskarG/InferenceOps), a separate project focused on centralized LLM infrastructure management.
 
 The two projects have different responsibilities:
 
-| AITop | InferenceOps |
+| EngineTop | InferenceOps |
 |---|---|
 | Local CLI/TUI monitoring | Centralized web dashboard |
 | On-host GPU and system visibility | Multi-server visibility |
@@ -230,14 +232,14 @@ The two projects have different responsibilities:
 | Inference metrics | Analytics and management |
 | Lightweight monitoring | Centralized operations |
 
-The long-term direction is to integrate AITop with InferenceOps through an optional exporter or agent API without duplicating their primary interfaces.
+The long-term direction is to integrate EngineTop with InferenceOps through an optional exporter or agent API without duplicating their primary interfaces.
 
 ## Repository Structure
 
 ```text
-aitop/
+enginetop/
 ├── cmd/
-│   └── aitop/              # CLI entry point
+│   └── enginetop/          # CLI entry point
 ├── internal/
 │   ├── app/                # Command orchestration
 │   ├── gpu/                # NVIDIA GPU collector
@@ -295,12 +297,12 @@ For major features or architectural changes, please open an issue first so the d
 
 ## License
 
-AITop is licensed under the **Apache License 2.0**.
+EngineTop is licensed under the **Apache License 2.0**.
 
 See [LICENSE](LICENSE) for details.
 
 ---
 
-If you find AITop useful, consider giving the project a ⭐ on GitHub!
+If you find EngineTop useful, consider giving the project a ⭐ on GitHub!
 
-**Links:** [GitHub Repository](https://github.com/UdayabaskarG/aitop) · [Releases](https://github.com/UdayabaskarG/aitop/releases) · [Report an Issue](https://github.com/UdayabaskarG/aitop/issues)
+**Links:** [GitHub Repository](https://github.com/UdayabaskarG/enginetop) · [Releases](https://github.com/UdayabaskarG/enginetop/releases) · [Report an Issue](https://github.com/UdayabaskarG/enginetop/issues)

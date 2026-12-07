@@ -1,4 +1,4 @@
-# AITop roadmap
+# EngineTop roadmap
 
 ## v0.1 — Host and GPU visibility
 - [x] NVIDIA GPU inventory and core telemetry
